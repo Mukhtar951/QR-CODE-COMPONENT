@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit&display=swap');
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: hsl(212,45%,89%);
+  font-family: "Outfit";
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 300px;
+  background: white;
+  text-align: center;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 8px 4px rgba(0,0,0,0.1);
+}
+
+h3 {
+  font-size: 25px;
+  padding: 15px 0;
+}
+
+p {
+  font-size: 16px;
+  line-height: 25px;
+  width: 250px;
+  padding-bottom: 18px;
+}
